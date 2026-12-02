@@ -1,7 +1,8 @@
-const CACHE_NAME = 'thu-thuy-en-v1';
+const CACHE_NAME = 'thu-thuy-en-v3';
 const APP_FILES = [
   './',
   './index.html',
+  './curriculum.js',
   './manifest.json',
   './apple-touch-icon.png',
   './assets/icon-192.png',
