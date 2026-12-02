@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Thu Thủy EN — Vườn tiếng Anh",
+  "short_name": "Thu Thủy EN",
+  "description": "Vườn luyện tiếng Anh mỗi ngày cho Khánh Minh và Nhã Linh.",
+  "lang": "vi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f8ff",
+  "theme_color": "#7863ed",
+  "icons": [
+    { "src": "./assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
