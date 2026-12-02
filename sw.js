@@ -1,4 +1,4 @@
-const CACHE_NAME = 'thu-thuy-en-v3';
+const CACHE_NAME = 'thu-thuy-en-v4';
 const APP_FILES = [
   './',
   './index.html',
